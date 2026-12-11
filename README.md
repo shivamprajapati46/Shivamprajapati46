@@ -1,5 +1,3 @@
-Here is your updated GitHub Profile `README.md` with your **Software Engineer** title, 2 years of experience, all new skills from your resume, your LeetCode profile, and your new portfolio link (`https://shivam-portfolio-sandy.vercel.app/`):
-
 ## Hi, I'm Shivam Prajapati 👋
 
 **Software Engineer** with 2 years of experience building scalable backend systems, RESTful APIs, and modern web applications.
